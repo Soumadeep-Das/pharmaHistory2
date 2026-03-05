@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "PharmaHistory",
+    "slug": "pharmahistory",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "android": {
+      "permissions": [
+        "CAMERA"
+      ],
+      "package": "com.anonymous.pharmahistory"
+    }
+  }
+}
