@@ -61,6 +61,7 @@ cp .env.example .env
 3. Run app:
 ```bash
 npm start
+npx expo start --clear --tunnel
 ```
 
 ## Database Schema
